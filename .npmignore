@@ -1,0 +1,8 @@
+test/
+.kiro/
+.gitignore
+.eslintrc.js
+.prettierrc
+coverage/
+*.test.js
+*.spec.js
